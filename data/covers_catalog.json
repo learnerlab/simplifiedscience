@@ -1,0 +1,1856 @@
+[
+  {
+    "id": "cf16a9bb-6430-4a60-8fe8-eb43a43a5f99",
+    "title": "The Great Gatsby",
+    "authors": [
+      "F. Scott Fitzgerald"
+    ],
+    "isbn": "9780743273565",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9780743273565-L.jpg",
+    "categories": [
+      "Fiction",
+      "Classics"
+    ],
+    "publisher": "Scribner",
+    "designer": "Scribner Art Dept",
+    "design_firm": "Scribner",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.283827+00:00"
+  },
+  {
+    "id": "29ad67a4-706b-4f2a-ae63-f55f1727fe6b",
+    "title": "1984",
+    "authors": [
+      "George Orwell"
+    ],
+    "isbn": "9780451524935",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9780451524935-L.jpg",
+    "categories": [
+      "Fiction",
+      "Dystopian"
+    ],
+    "publisher": "Signet Classics",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.283905+00:00"
+  },
+  {
+    "id": "50f219ae-0cc5-4480-998c-116dd8df7de2",
+    "title": "To Kill a Mockingbird",
+    "authors": [
+      "Harper Lee"
+    ],
+    "isbn": "9780061120084",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9780061120084-L.jpg",
+    "categories": [
+      "Fiction",
+      "Classics"
+    ],
+    "publisher": "HarperCollins",
+    "designer": "Chip Kidd",
+    "design_firm": "HarperCollins",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.283923+00:00"
+  },
+  {
+    "id": "01c5de69-292a-4edf-9f6c-f388dd2878f8",
+    "title": "The Catcher in the Rye",
+    "authors": [
+      "J.D. Salinger"
+    ],
+    "isbn": "9780316769488",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9780316769488-L.jpg",
+    "categories": [
+      "Fiction",
+      "Classics"
+    ],
+    "publisher": "Little Brown",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.283944+00:00"
+  },
+  {
+    "id": "e0da2d2c-b819-479a-ae94-6a7b6d1bf675",
+    "title": "Beloved",
+    "authors": [
+      "Toni Morrison"
+    ],
+    "isbn": "9781400033416",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9781400033416-L.jpg",
+    "categories": [
+      "Fiction",
+      "Literary"
+    ],
+    "publisher": "Vintage",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.283959+00:00"
+  },
+  {
+    "id": "cae1daef-55df-4fd7-a219-6e71a920e0ef",
+    "title": "The Road",
+    "authors": [
+      "Cormac McCarthy"
+    ],
+    "isbn": "9780307387899",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9780307387899-L.jpg",
+    "categories": [
+      "Fiction",
+      "Post-Apocalyptic"
+    ],
+    "publisher": "Vintage",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.283974+00:00"
+  },
+  {
+    "id": "7fad306a-a529-4c67-b90c-d017d24f0a19",
+    "title": "Kafka on the Shore",
+    "authors": [
+      "Haruki Murakami"
+    ],
+    "isbn": "9781400079278",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9781400079278-L.jpg",
+    "categories": [
+      "Fiction",
+      "Literary"
+    ],
+    "publisher": "Vintage",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.283987+00:00"
+  },
+  {
+    "id": "e617c666-c29f-4612-89c2-e7beb1830cb3",
+    "title": "Norwegian Wood",
+    "authors": [
+      "Haruki Murakami"
+    ],
+    "isbn": "9780375704024",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9780375704024-L.jpg",
+    "categories": [
+      "Fiction",
+      "Literary"
+    ],
+    "publisher": "Vintage",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.284007+00:00"
+  },
+  {
+    "id": "d38d1c7c-a487-404c-a5ad-93a19ea2d02f",
+    "title": "The Wind-Up Bird Chronicle",
+    "authors": [
+      "Haruki Murakami"
+    ],
+    "isbn": "9780679775430",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9780679775430-L.jpg",
+    "categories": [
+      "Fiction",
+      "Literary"
+    ],
+    "publisher": "Vintage",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.284021+00:00"
+  },
+  {
+    "id": "eeeb4d59-e835-4562-b905-c51034ca06cb",
+    "title": "Americanah",
+    "authors": [
+      "Chimamanda Ngozi Adichie"
+    ],
+    "isbn": "9780307455925",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9780307455925-L.jpg",
+    "categories": [
+      "Fiction",
+      "Literary"
+    ],
+    "publisher": "Anchor",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.284035+00:00"
+  },
+  {
+    "id": "c00c46ab-58c5-4048-853d-728615d50502",
+    "title": "The Goldfinch",
+    "authors": [
+      "Donna Tartt"
+    ],
+    "isbn": "9780316055437",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9780316055437-L.jpg",
+    "categories": [
+      "Fiction",
+      "Literary"
+    ],
+    "publisher": "Back Bay Books",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.284048+00:00"
+  },
+  {
+    "id": "089a4d7a-bfb0-45cd-b0e1-7d168a3c1606",
+    "title": "A Little Life",
+    "authors": [
+      "Hanya Yanagihara"
+    ],
+    "isbn": "9780385539258",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9780385539258-L.jpg",
+    "categories": [
+      "Fiction",
+      "Literary"
+    ],
+    "publisher": "Doubleday",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.284061+00:00"
+  },
+  {
+    "id": "b23166bb-ff55-4d30-95b1-03aabd7963bb",
+    "title": "The Secret History",
+    "authors": [
+      "Donna Tartt"
+    ],
+    "isbn": "9781400031702",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9781400031702-L.jpg",
+    "categories": [
+      "Fiction",
+      "Thriller"
+    ],
+    "publisher": "Vintage",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.284076+00:00"
+  },
+  {
+    "id": "7e5098f4-a7bc-4987-a625-edc1f0d56478",
+    "title": "Where the Crawdads Sing",
+    "authors": [
+      "Delia Owens"
+    ],
+    "isbn": "9780735219090",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9780735219090-L.jpg",
+    "categories": [
+      "Fiction",
+      "Mystery"
+    ],
+    "publisher": "Putnam",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.284088+00:00"
+  },
+  {
+    "id": "b49c362b-619c-4a49-a57a-1c34f3ca0cf1",
+    "title": "Circe",
+    "authors": [
+      "Madeline Miller"
+    ],
+    "isbn": "9780316556347",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9780316556347-L.jpg",
+    "categories": [
+      "Fiction",
+      "Fantasy"
+    ],
+    "publisher": "Back Bay Books",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.284102+00:00"
+  },
+  {
+    "id": "f2ddbc75-3fda-4203-8050-e0f3b229e404",
+    "title": "The Song of Achilles",
+    "authors": [
+      "Madeline Miller"
+    ],
+    "isbn": "9780062060624",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9780062060624-L.jpg",
+    "categories": [
+      "Fiction",
+      "Fantasy"
+    ],
+    "publisher": "Ecco",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.284114+00:00"
+  },
+  {
+    "id": "67151bc2-511e-4582-9e65-3e54fd888d1c",
+    "title": "Normal People",
+    "authors": [
+      "Sally Rooney"
+    ],
+    "isbn": "9781984822185",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9781984822185-L.jpg",
+    "categories": [
+      "Fiction",
+      "Literary"
+    ],
+    "publisher": "Hogarth",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.284127+00:00"
+  },
+  {
+    "id": "c154b15e-b81c-42fe-9d8f-e54a63c69269",
+    "title": "Beautiful World, Where Are You",
+    "authors": [
+      "Sally Rooney"
+    ],
+    "isbn": "9780374602604",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9780374602604-L.jpg",
+    "categories": [
+      "Fiction",
+      "Literary"
+    ],
+    "publisher": "FSG",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.284141+00:00"
+  },
+  {
+    "id": "17384962-726b-481b-a858-2417154d3d44",
+    "title": "The Overstory",
+    "authors": [
+      "Richard Powers"
+    ],
+    "isbn": "9780393356687",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9780393356687-L.jpg",
+    "categories": [
+      "Fiction",
+      "Literary"
+    ],
+    "publisher": "Norton",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.284155+00:00"
+  },
+  {
+    "id": "3467331e-850a-48fd-8358-435ea3c2b525",
+    "title": "Pachinko",
+    "authors": [
+      "Min Jin Lee"
+    ],
+    "isbn": "9781455563920",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9781455563920-L.jpg",
+    "categories": [
+      "Fiction",
+      "Historical"
+    ],
+    "publisher": "Grand Central",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.284167+00:00"
+  },
+  {
+    "id": "29c8b77c-d92c-4ac8-a377-c811e94ba461",
+    "title": "Educated",
+    "authors": [
+      "Tara Westover"
+    ],
+    "isbn": "9780399590504",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9780399590504-L.jpg",
+    "categories": [
+      "Memoir",
+      "Nonfiction"
+    ],
+    "publisher": "Random House",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.284180+00:00"
+  },
+  {
+    "id": "b53cb1f9-ad1a-4c40-bffc-ef81d0cd96d1",
+    "title": "Becoming",
+    "authors": [
+      "Michelle Obama"
+    ],
+    "isbn": "9781524763138",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9781524763138-L.jpg",
+    "categories": [
+      "Memoir",
+      "Nonfiction"
+    ],
+    "publisher": "Crown",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.284192+00:00"
+  },
+  {
+    "id": "6f900f1c-d1a4-44ea-9e22-49ba34b3d577",
+    "title": "The Nightingale",
+    "authors": [
+      "Kristin Hannah"
+    ],
+    "isbn": "9781250080400",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9781250080400-L.jpg",
+    "categories": [
+      "Fiction",
+      "Historical"
+    ],
+    "publisher": "St. Martin's Griffin",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.284205+00:00"
+  },
+  {
+    "id": "1d69f86a-d2ca-4872-9b0c-61aec7d0d1f2",
+    "title": "All the Light We Cannot See",
+    "authors": [
+      "Anthony Doerr"
+    ],
+    "isbn": "9781501173219",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9781501173219-L.jpg",
+    "categories": [
+      "Fiction",
+      "Historical"
+    ],
+    "publisher": "Scribner",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.284217+00:00"
+  },
+  {
+    "id": "22f17da7-5614-4f34-b164-673f807cd5a1",
+    "title": "The Underground Railroad",
+    "authors": [
+      "Colson Whitehead"
+    ],
+    "isbn": "9780385542364",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9780385542364-L.jpg",
+    "categories": [
+      "Fiction",
+      "Historical"
+    ],
+    "publisher": "Doubleday",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.284229+00:00"
+  },
+  {
+    "id": "c363798e-bad6-4f93-8768-de76b0a34050",
+    "title": "Lincoln in the Bardo",
+    "authors": [
+      "George Saunders"
+    ],
+    "isbn": "9780812985405",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9780812985405-L.jpg",
+    "categories": [
+      "Fiction",
+      "Literary"
+    ],
+    "publisher": "Random House",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.284241+00:00"
+  },
+  {
+    "id": "e86acb60-5a96-408c-9316-5d77cdb9e61f",
+    "title": "The Remains of the Day",
+    "authors": [
+      "Kazuo Ishiguro"
+    ],
+    "isbn": "9780679731726",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9780679731726-L.jpg",
+    "categories": [
+      "Fiction",
+      "Literary"
+    ],
+    "publisher": "Vintage",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.284256+00:00"
+  },
+  {
+    "id": "df7f5e43-8258-4f40-a592-7385d6efca48",
+    "title": "Never Let Me Go",
+    "authors": [
+      "Kazuo Ishiguro"
+    ],
+    "isbn": "9781400078776",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9781400078776-L.jpg",
+    "categories": [
+      "Fiction",
+      "Dystopian"
+    ],
+    "publisher": "Vintage",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.284272+00:00"
+  },
+  {
+    "id": "b382d079-0e04-410b-841a-d13c8aee5d6a",
+    "title": "Klara and the Sun",
+    "authors": [
+      "Kazuo Ishiguro"
+    ],
+    "isbn": "9780593318171",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9780593318171-L.jpg",
+    "categories": [
+      "Fiction",
+      "Literary"
+    ],
+    "publisher": "Vintage",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.284285+00:00"
+  },
+  {
+    "id": "e67f69dd-4753-4fb0-b90a-c97142823eae",
+    "title": "The Vanishing Half",
+    "authors": [
+      "Brit Bennett"
+    ],
+    "isbn": "9780525536291",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9780525536291-L.jpg",
+    "categories": [
+      "Fiction",
+      "Literary"
+    ],
+    "publisher": "Riverhead",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.284298+00:00"
+  },
+  {
+    "id": "b93208c2-93aa-4013-b168-7eea497d486b",
+    "title": "My Year of Rest and Relaxation",
+    "authors": [
+      "Ottessa Moshfegh"
+    ],
+    "isbn": "9780525522133",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9780525522133-L.jpg",
+    "categories": [
+      "Fiction",
+      "Literary"
+    ],
+    "publisher": "Penguin",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.284310+00:00"
+  },
+  {
+    "id": "c6fbe852-68d2-4c1e-bd1f-f34006f547c9",
+    "title": "Severance",
+    "authors": [
+      "Ling Ma"
+    ],
+    "isbn": "9781250214997",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9781250214997-L.jpg",
+    "categories": [
+      "Fiction",
+      "Dystopian"
+    ],
+    "publisher": "Picador",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.284324+00:00"
+  },
+  {
+    "id": "2f4f67af-3c96-4799-a7e3-7b82b1c265bb",
+    "title": "Piranesi",
+    "authors": [
+      "Susanna Clarke"
+    ],
+    "isbn": "9781635575798",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9781635575798-L.jpg",
+    "categories": [
+      "Fiction",
+      "Fantasy"
+    ],
+    "publisher": "Bloomsbury",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.284336+00:00"
+  },
+  {
+    "id": "6c830583-6078-404d-a629-bd25db095747",
+    "title": "The Hitchhiker's Guide to the Galaxy",
+    "authors": [
+      "Douglas Adams"
+    ],
+    "isbn": "9780345391803",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9780345391803-L.jpg",
+    "categories": [
+      "Fiction",
+      "Science Fiction"
+    ],
+    "publisher": "Del Rey",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.284349+00:00"
+  },
+  {
+    "id": "54de85a1-29ba-4cd0-a820-82bef7617e7b",
+    "title": "Dune",
+    "authors": [
+      "Frank Herbert"
+    ],
+    "isbn": "9780441172719",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9780441172719-L.jpg",
+    "categories": [
+      "Fiction",
+      "Science Fiction"
+    ],
+    "publisher": "Ace",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.284362+00:00"
+  },
+  {
+    "id": "105f260e-74ec-4e6d-9210-c4d35dc858ee",
+    "title": "Neuromancer",
+    "authors": [
+      "William Gibson"
+    ],
+    "isbn": "9780441569595",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9780441569595-L.jpg",
+    "categories": [
+      "Fiction",
+      "Science Fiction"
+    ],
+    "publisher": "Ace",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.284374+00:00"
+  },
+  {
+    "id": "d8d402b3-2306-48b9-aac7-84ccb8302dd4",
+    "title": "The Left Hand of Darkness",
+    "authors": [
+      "Ursula K. Le Guin"
+    ],
+    "isbn": "9780441478125",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9780441478125-L.jpg",
+    "categories": [
+      "Fiction",
+      "Science Fiction"
+    ],
+    "publisher": "Ace",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.284387+00:00"
+  },
+  {
+    "id": "25653851-fb6b-4fb1-b73b-014710e9632d",
+    "title": "Slaughterhouse-Five",
+    "authors": [
+      "Kurt Vonnegut"
+    ],
+    "isbn": "9780385333481",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9780385333481-L.jpg",
+    "categories": [
+      "Fiction",
+      "Classics"
+    ],
+    "publisher": "Dial Press",
+    "designer": "Chip Kidd",
+    "design_firm": "Knopf",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.284396+00:00"
+  },
+  {
+    "id": "aa876afe-4fb4-456c-a5ec-4b34bc54e30b",
+    "title": "Catch-22",
+    "authors": [
+      "Joseph Heller"
+    ],
+    "isbn": "9781451626650",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9781451626650-L.jpg",
+    "categories": [
+      "Fiction",
+      "Classics"
+    ],
+    "publisher": "Simon & Schuster",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.284409+00:00"
+  },
+  {
+    "id": "f893a7cb-c8d8-4239-827b-847322c4e09e",
+    "title": "One Hundred Years of Solitude",
+    "authors": [
+      "Gabriel Garcia Marquez"
+    ],
+    "isbn": "9780060883287",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9780060883287-L.jpg",
+    "categories": [
+      "Fiction",
+      "Literary"
+    ],
+    "publisher": "Harper Perennial",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.284421+00:00"
+  },
+  {
+    "id": "d1328b8b-330a-46a3-a8e4-b5273404a305",
+    "title": "The House of the Spirits",
+    "authors": [
+      "Isabel Allende"
+    ],
+    "isbn": "9781501117015",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9781501117015-L.jpg",
+    "categories": [
+      "Fiction",
+      "Literary"
+    ],
+    "publisher": "Atria",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.284435+00:00"
+  },
+  {
+    "id": "bd500876-f93b-47c3-bbd0-18842038834e",
+    "title": "Invisible Man",
+    "authors": [
+      "Ralph Ellison"
+    ],
+    "isbn": "9780679732761",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9780679732761-L.jpg",
+    "categories": [
+      "Fiction",
+      "Classics"
+    ],
+    "publisher": "Vintage",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.284448+00:00"
+  },
+  {
+    "id": "84beadb5-4667-4def-bdec-bb7efcca0b48",
+    "title": "The Bell Jar",
+    "authors": [
+      "Sylvia Plath"
+    ],
+    "isbn": "9780061148514",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9780061148514-L.jpg",
+    "categories": [
+      "Fiction",
+      "Classics"
+    ],
+    "publisher": "Harper Perennial",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.284460+00:00"
+  },
+  {
+    "id": "07df297d-e1dc-4ab6-a641-81ab119d3bf0",
+    "title": "On Earth We're Briefly Gorgeous",
+    "authors": [
+      "Ocean Vuong"
+    ],
+    "isbn": "9780525562047",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9780525562047-L.jpg",
+    "categories": [
+      "Fiction",
+      "Literary"
+    ],
+    "publisher": "Penguin",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.284473+00:00"
+  },
+  {
+    "id": "fe95fd05-eccf-49d7-96d7-467ab2083c72",
+    "title": "The Sympathizer",
+    "authors": [
+      "Viet Thanh Nguyen"
+    ],
+    "isbn": "9780802124944",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9780802124944-L.jpg",
+    "categories": [
+      "Fiction",
+      "Literary"
+    ],
+    "publisher": "Grove Press",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.284485+00:00"
+  },
+  {
+    "id": "c181da44-d897-4a5c-bc4c-bdcd08cfe0bf",
+    "title": "Homegoing",
+    "authors": [
+      "Yaa Gyasi"
+    ],
+    "isbn": "9781101971062",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9781101971062-L.jpg",
+    "categories": [
+      "Fiction",
+      "Historical"
+    ],
+    "publisher": "Vintage",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.284497+00:00"
+  },
+  {
+    "id": "7e3379de-52b1-4230-8548-0970f5b47baa",
+    "title": "The Brief Wondrous Life of Oscar Wao",
+    "authors": [
+      "Junot Diaz"
+    ],
+    "isbn": "9781594483295",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9781594483295-L.jpg",
+    "categories": [
+      "Fiction",
+      "Literary"
+    ],
+    "publisher": "Riverhead",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.284516+00:00"
+  },
+  {
+    "id": "1b3580fc-9bd4-4a34-8c85-f8f75b8e7ec4",
+    "title": "White Teeth",
+    "authors": [
+      "Zadie Smith"
+    ],
+    "isbn": "9780375703867",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9780375703867-L.jpg",
+    "categories": [
+      "Fiction",
+      "Literary"
+    ],
+    "publisher": "Vintage",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.284530+00:00"
+  },
+  {
+    "id": "d00f0245-3de7-4cf1-9b64-96c967c4c39a",
+    "title": "On Beauty",
+    "authors": [
+      "Zadie Smith"
+    ],
+    "isbn": "9780143037743",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9780143037743-L.jpg",
+    "categories": [
+      "Fiction",
+      "Literary"
+    ],
+    "publisher": "Penguin",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.284543+00:00"
+  },
+  {
+    "id": "56e0dcfe-a7f8-4536-8dad-7962ab8718ee",
+    "title": "The Corrections",
+    "authors": [
+      "Jonathan Franzen"
+    ],
+    "isbn": "9780312421274",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9780312421274-L.jpg",
+    "categories": [
+      "Fiction",
+      "Literary"
+    ],
+    "publisher": "Picador",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.284556+00:00"
+  },
+  {
+    "id": "964c16e3-1a86-49c3-93b1-7a03c28e38d5",
+    "title": "Freedom",
+    "authors": [
+      "Jonathan Franzen"
+    ],
+    "isbn": "9780312576462",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9780312576462-L.jpg",
+    "categories": [
+      "Fiction",
+      "Literary"
+    ],
+    "publisher": "Picador",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.284568+00:00"
+  },
+  {
+    "id": "fe931947-c4b4-4bd3-98cc-b5981e1aaefa",
+    "title": "Atonement",
+    "authors": [
+      "Ian McEwan"
+    ],
+    "isbn": "9780385721790",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9780385721790-L.jpg",
+    "categories": [
+      "Fiction",
+      "Literary"
+    ],
+    "publisher": "Anchor",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.284580+00:00"
+  },
+  {
+    "id": "644f04c1-4574-4ca0-9abc-0019bcfd404f",
+    "title": "The God of Small Things",
+    "authors": [
+      "Arundhati Roy"
+    ],
+    "isbn": "9780812979657",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9780812979657-L.jpg",
+    "categories": [
+      "Fiction",
+      "Literary"
+    ],
+    "publisher": "Random House",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.284593+00:00"
+  },
+  {
+    "id": "987a5d00-4087-406c-9651-81fafe0c9c5c",
+    "title": "The Kite Runner",
+    "authors": [
+      "Khaled Hosseini"
+    ],
+    "isbn": "9781594631931",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9781594631931-L.jpg",
+    "categories": [
+      "Fiction",
+      "Literary"
+    ],
+    "publisher": "Riverhead",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.284606+00:00"
+  },
+  {
+    "id": "bfe7dc2a-ee31-4b7d-846d-6a96d0691b3b",
+    "title": "A Thousand Splendid Suns",
+    "authors": [
+      "Khaled Hosseini"
+    ],
+    "isbn": "9781594483851",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9781594483851-L.jpg",
+    "categories": [
+      "Fiction",
+      "Literary"
+    ],
+    "publisher": "Riverhead",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.284620+00:00"
+  },
+  {
+    "id": "1f72362a-4dae-4698-9c99-0ad3185dc131",
+    "title": "The Name of the Wind",
+    "authors": [
+      "Patrick Rothfuss"
+    ],
+    "isbn": "9780756404741",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9780756404741-L.jpg",
+    "categories": [
+      "Fiction",
+      "Fantasy"
+    ],
+    "publisher": "DAW",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.284633+00:00"
+  },
+  {
+    "id": "f4f7ef67-2d08-4ea9-a627-3119f9c62cab",
+    "title": "The Night Circus",
+    "authors": [
+      "Erin Morgenstern"
+    ],
+    "isbn": "9780385534635",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9780385534635-L.jpg",
+    "categories": [
+      "Fiction",
+      "Fantasy"
+    ],
+    "publisher": "Anchor",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.284646+00:00"
+  },
+  {
+    "id": "252b4509-0bd3-4386-8f94-374e52c54524",
+    "title": "Station Eleven",
+    "authors": [
+      "Emily St. John Mandel"
+    ],
+    "isbn": "9780385353304",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9780385353304-L.jpg",
+    "categories": [
+      "Fiction",
+      "Dystopian"
+    ],
+    "publisher": "Vintage",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.284660+00:00"
+  },
+  {
+    "id": "bf4f729c-696e-4310-8d4e-6b4262845eee",
+    "title": "The Glass Hotel",
+    "authors": [
+      "Emily St. John Mandel"
+    ],
+    "isbn": "9780525521143",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9780525521143-L.jpg",
+    "categories": [
+      "Fiction",
+      "Literary"
+    ],
+    "publisher": "Vintage",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.284673+00:00"
+  },
+  {
+    "id": "699a9a24-3eb1-4853-8bef-d7e31bfe15b7",
+    "title": "Exhalation",
+    "authors": [
+      "Ted Chiang"
+    ],
+    "isbn": "9781101947883",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9781101947883-L.jpg",
+    "categories": [
+      "Fiction",
+      "Science Fiction"
+    ],
+    "publisher": "Vintage",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.284686+00:00"
+  },
+  {
+    "id": "1fb3ce1e-5884-44e8-9525-8063ba036024",
+    "title": "The Handmaid's Tale",
+    "authors": [
+      "Margaret Atwood"
+    ],
+    "isbn": "9780385490818",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9780385490818-L.jpg",
+    "categories": [
+      "Fiction",
+      "Dystopian"
+    ],
+    "publisher": "Anchor",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.284700+00:00"
+  },
+  {
+    "id": "bd025bbd-781d-48b4-8922-ae2aa224de9e",
+    "title": "Oryx and Crake",
+    "authors": [
+      "Margaret Atwood"
+    ],
+    "isbn": "9780385721677",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9780385721677-L.jpg",
+    "categories": [
+      "Fiction",
+      "Science Fiction"
+    ],
+    "publisher": "Anchor",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.284713+00:00"
+  },
+  {
+    "id": "f19cc3ef-8433-4182-8a41-2d3e6b2e1912",
+    "title": "The Blind Assassin",
+    "authors": [
+      "Margaret Atwood"
+    ],
+    "isbn": "9780385720953",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9780385720953-L.jpg",
+    "categories": [
+      "Fiction",
+      "Literary"
+    ],
+    "publisher": "Anchor",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.284725+00:00"
+  },
+  {
+    "id": "a0998169-5349-46fb-9762-b072223dd954",
+    "title": "The Power",
+    "authors": [
+      "Naomi Alderman"
+    ],
+    "isbn": "9780316547611",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9780316547611-L.jpg",
+    "categories": [
+      "Fiction",
+      "Science Fiction"
+    ],
+    "publisher": "Back Bay Books",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.284737+00:00"
+  },
+  {
+    "id": "79c66a60-ce37-4ed2-ab9c-b2cfbb78b209",
+    "title": "An American Marriage",
+    "authors": [
+      "Tayari Jones"
+    ],
+    "isbn": "9781616208776",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9781616208776-L.jpg",
+    "categories": [
+      "Fiction",
+      "Literary"
+    ],
+    "publisher": "Algonquin",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.284794+00:00"
+  },
+  {
+    "id": "a82b0e8b-cf5e-49ac-9540-aeb93fea2c12",
+    "title": "Such a Fun Age",
+    "authors": [
+      "Kiley Reid"
+    ],
+    "isbn": "9780525541905",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9780525541905-L.jpg",
+    "categories": [
+      "Fiction",
+      "Literary"
+    ],
+    "publisher": "Putnam",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.284809+00:00"
+  },
+  {
+    "id": "76805550-e7a2-4a02-98d3-1272c298b275",
+    "title": "Hamnet",
+    "authors": [
+      "Maggie O'Farrell"
+    ],
+    "isbn": "9780525657606",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9780525657606-L.jpg",
+    "categories": [
+      "Fiction",
+      "Historical"
+    ],
+    "publisher": "Vintage",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.284821+00:00"
+  },
+  {
+    "id": "edc91974-c65a-4805-a11d-4ef444b671a8",
+    "title": "Shuggie Bain",
+    "authors": [
+      "Douglas Stuart"
+    ],
+    "isbn": "9780802148049",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9780802148049-L.jpg",
+    "categories": [
+      "Fiction",
+      "Literary"
+    ],
+    "publisher": "Grove Press",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.284838+00:00"
+  },
+  {
+    "id": "4925fcf3-a887-4178-9f4c-52ac30448d92",
+    "title": "The Nickel Boys",
+    "authors": [
+      "Colson Whitehead"
+    ],
+    "isbn": "9780345804983",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9780345804983-L.jpg",
+    "categories": [
+      "Fiction",
+      "Historical"
+    ],
+    "publisher": "Anchor",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.284852+00:00"
+  },
+  {
+    "id": "c181abe9-8c3b-4199-87ed-020315dd7372",
+    "title": "Interior Chinatown",
+    "authors": [
+      "Charles Yu"
+    ],
+    "isbn": "9780307907196",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9780307907196-L.jpg",
+    "categories": [
+      "Fiction",
+      "Literary"
+    ],
+    "publisher": "Vintage",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.284865+00:00"
+  },
+  {
+    "id": "ff921792-6178-4caa-b154-3944a004eaa2",
+    "title": "Detransition, Baby",
+    "authors": [
+      "Torrey Peters"
+    ],
+    "isbn": "9780593133378",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9780593133378-L.jpg",
+    "categories": [
+      "Fiction",
+      "Literary"
+    ],
+    "publisher": "One World",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.284902+00:00"
+  },
+  {
+    "id": "45879f25-3a12-4d71-99a6-20854518a7a9",
+    "title": "Matrix",
+    "authors": [
+      "Lauren Groff"
+    ],
+    "isbn": "9781594634499",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9781594634499-L.jpg",
+    "categories": [
+      "Fiction",
+      "Historical"
+    ],
+    "publisher": "Riverhead",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.284919+00:00"
+  },
+  {
+    "id": "901230f9-e8e6-4305-9518-672f2786b17b",
+    "title": "Cloud Cuckoo Land",
+    "authors": [
+      "Anthony Doerr"
+    ],
+    "isbn": "9781982168438",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9781982168438-L.jpg",
+    "categories": [
+      "Fiction",
+      "Literary"
+    ],
+    "publisher": "Scribner",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.284935+00:00"
+  },
+  {
+    "id": "b179fcd5-54c0-4558-b6cc-08144b3eb6bd",
+    "title": "The Seven Husbands of Evelyn Hugo",
+    "authors": [
+      "Taylor Jenkins Reid"
+    ],
+    "isbn": "9781501161933",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9781501161933-L.jpg",
+    "categories": [
+      "Fiction",
+      "Historical"
+    ],
+    "publisher": "Washington Square Press",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.284948+00:00"
+  },
+  {
+    "id": "010699f1-54d5-4690-a2d2-041b80e651f7",
+    "title": "Daisy Jones & The Six",
+    "authors": [
+      "Taylor Jenkins Reid"
+    ],
+    "isbn": "9781524798642",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9781524798642-L.jpg",
+    "categories": [
+      "Fiction",
+      "Literary"
+    ],
+    "publisher": "Ballantine",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.284961+00:00"
+  },
+  {
+    "id": "11f2b40f-7f0e-49dd-a7ba-340346542ae2",
+    "title": "Malibu Rising",
+    "authors": [
+      "Taylor Jenkins Reid"
+    ],
+    "isbn": "9781524798659",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9781524798659-L.jpg",
+    "categories": [
+      "Fiction",
+      "Literary"
+    ],
+    "publisher": "Ballantine",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.284974+00:00"
+  },
+  {
+    "id": "a46dc4e9-0c4e-4489-b594-c402b3187334",
+    "title": "Mexican Gothic",
+    "authors": [
+      "Silvia Moreno-Garcia"
+    ],
+    "isbn": "9780525620785",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9780525620785-L.jpg",
+    "categories": [
+      "Fiction",
+      "Horror"
+    ],
+    "publisher": "Del Rey",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.284988+00:00"
+  },
+  {
+    "id": "52a2196c-d183-4cd9-9bd6-d17daeef3ac8",
+    "title": "The Invisible Life of Addie LaRue",
+    "authors": [
+      "V.E. Schwab"
+    ],
+    "isbn": "9780765387561",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9780765387561-L.jpg",
+    "categories": [
+      "Fiction",
+      "Fantasy"
+    ],
+    "publisher": "Tor",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.285003+00:00"
+  },
+  {
+    "id": "b87c6444-b2df-4b32-a10e-e33e20c77376",
+    "title": "Project Hail Mary",
+    "authors": [
+      "Andy Weir"
+    ],
+    "isbn": "9780593135204",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9780593135204-L.jpg",
+    "categories": [
+      "Fiction",
+      "Science Fiction"
+    ],
+    "publisher": "Ballantine",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.285015+00:00"
+  },
+  {
+    "id": "bfeed29a-0895-48bf-bf87-d0e4f611d82e",
+    "title": "The Midnight Library",
+    "authors": [
+      "Matt Haig"
+    ],
+    "isbn": "9780525559474",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9780525559474-L.jpg",
+    "categories": [
+      "Fiction",
+      "Literary"
+    ],
+    "publisher": "Viking",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.285030+00:00"
+  },
+  {
+    "id": "cfa4305d-12a1-424d-bc86-b5764ef96669",
+    "title": "Crying in H Mart",
+    "authors": [
+      "Michelle Zauner"
+    ],
+    "isbn": "9781984898951",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9781984898951-L.jpg",
+    "categories": [
+      "Memoir",
+      "Nonfiction"
+    ],
+    "publisher": "Vintage",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.285042+00:00"
+  },
+  {
+    "id": "aa5eabfb-9901-4a42-8942-5faf0e767cd7",
+    "title": "The Anthropocene Reviewed",
+    "authors": [
+      "John Green"
+    ],
+    "isbn": "9780525555216",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9780525555216-L.jpg",
+    "categories": [
+      "Nonfiction",
+      "Essays"
+    ],
+    "publisher": "Dutton",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.285054+00:00"
+  },
+  {
+    "id": "453cb130-e903-43bd-8650-f9a5c0a35fdf",
+    "title": "Think Again",
+    "authors": [
+      "Adam Grant"
+    ],
+    "isbn": "9781984878106",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9781984878106-L.jpg",
+    "categories": [
+      "Nonfiction",
+      "Psychology"
+    ],
+    "publisher": "Viking",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.285068+00:00"
+  },
+  {
+    "id": "52de18e2-a8bc-464c-8a04-e224bb01dcaf",
+    "title": "Sapiens",
+    "authors": [
+      "Yuval Noah Harari"
+    ],
+    "isbn": "9780062316097",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9780062316097-L.jpg",
+    "categories": [
+      "Nonfiction",
+      "History"
+    ],
+    "publisher": "Harper Perennial",
+    "designer": "Milan Bozic",
+    "design_firm": "HarperCollins",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.285078+00:00"
+  },
+  {
+    "id": "4b446429-92be-414b-97b1-bf88d4beade8",
+    "title": "Homo Deus",
+    "authors": [
+      "Yuval Noah Harari"
+    ],
+    "isbn": "9780062464347",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9780062464347-L.jpg",
+    "categories": [
+      "Nonfiction",
+      "History"
+    ],
+    "publisher": "Harper Perennial",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.285091+00:00"
+  },
+  {
+    "id": "305a65c0-18a1-4840-9c1c-faf92f98fc75",
+    "title": "The Design of Everyday Things",
+    "authors": [
+      "Don Norman"
+    ],
+    "isbn": "9780465050659",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9780465050659-L.jpg",
+    "categories": [
+      "Nonfiction",
+      "Design"
+    ],
+    "publisher": "Basic Books",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.285104+00:00"
+  },
+  {
+    "id": "52dc370e-6eef-472e-918e-dbe8ce494675",
+    "title": "Thinking, Fast and Slow",
+    "authors": [
+      "Daniel Kahneman"
+    ],
+    "isbn": "9780374533557",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9780374533557-L.jpg",
+    "categories": [
+      "Nonfiction",
+      "Psychology"
+    ],
+    "publisher": "FSG",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.285116+00:00"
+  },
+  {
+    "id": "c57a5c22-788e-4a3f-a4f2-8b8bd9559403",
+    "title": "Between the World and Me",
+    "authors": [
+      "Ta-Nehisi Coates"
+    ],
+    "isbn": "9780812993547",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9780812993547-L.jpg",
+    "categories": [
+      "Nonfiction",
+      "Memoir"
+    ],
+    "publisher": "One World",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.285130+00:00"
+  },
+  {
+    "id": "a1958b91-b31e-40ad-b368-e6aa19a041bd",
+    "title": "The Warmth of Other Suns",
+    "authors": [
+      "Isabel Wilkerson"
+    ],
+    "isbn": "9780679763888",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9780679763888-L.jpg",
+    "categories": [
+      "Nonfiction",
+      "History"
+    ],
+    "publisher": "Vintage",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.285143+00:00"
+  },
+  {
+    "id": "12f9a34e-d576-4e05-b222-edc3fffbf898",
+    "title": "Just Mercy",
+    "authors": [
+      "Bryan Stevenson"
+    ],
+    "isbn": "9780812984965",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9780812984965-L.jpg",
+    "categories": [
+      "Nonfiction",
+      "Law"
+    ],
+    "publisher": "One World",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.285155+00:00"
+  },
+  {
+    "id": "60a5d43b-59f3-45d7-be23-30cc98662936",
+    "title": "Atomic Habits",
+    "authors": [
+      "James Clear"
+    ],
+    "isbn": "9780735211292",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9780735211292-L.jpg",
+    "categories": [
+      "Nonfiction",
+      "Self-Help"
+    ],
+    "publisher": "Avery",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.285168+00:00"
+  },
+  {
+    "id": "e04242e4-11a5-4dd4-b0c1-b2960696754d",
+    "title": "The Body Keeps the Score",
+    "authors": [
+      "Bessel van der Kolk"
+    ],
+    "isbn": "9780143127741",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9780143127741-L.jpg",
+    "categories": [
+      "Nonfiction",
+      "Psychology"
+    ],
+    "publisher": "Penguin",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.285180+00:00"
+  },
+  {
+    "id": "006ea568-82f6-461e-91e6-b59418e9b223",
+    "title": "Born a Crime",
+    "authors": [
+      "Trevor Noah"
+    ],
+    "isbn": "9780399588198",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9780399588198-L.jpg",
+    "categories": [
+      "Memoir",
+      "Nonfiction"
+    ],
+    "publisher": "One World",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.285195+00:00"
+  },
+  {
+    "id": "70f5fd77-82dd-4243-8f3a-c433710a90dc",
+    "title": "When Breath Becomes Air",
+    "authors": [
+      "Paul Kalanithi"
+    ],
+    "isbn": "9780812988406",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9780812988406-L.jpg",
+    "categories": [
+      "Memoir",
+      "Nonfiction"
+    ],
+    "publisher": "Random House",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.285208+00:00"
+  },
+  {
+    "id": "7a599f41-a618-42f5-9378-1c7125c8adf8",
+    "title": "Know My Name",
+    "authors": [
+      "Chanel Miller"
+    ],
+    "isbn": "9780735223714",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9780735223714-L.jpg",
+    "categories": [
+      "Memoir",
+      "Nonfiction"
+    ],
+    "publisher": "Penguin",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.285220+00:00"
+  },
+  {
+    "id": "0e0383d0-f5bb-42cd-a977-d1d108019160",
+    "title": "Minor Feelings",
+    "authors": [
+      "Cathy Park Hong"
+    ],
+    "isbn": "9781984820365",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9781984820365-L.jpg",
+    "categories": [
+      "Nonfiction",
+      "Essays"
+    ],
+    "publisher": "One World",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.285233+00:00"
+  },
+  {
+    "id": "7621cb4e-841a-4b55-bec5-90019d8ea319",
+    "title": "In the Dream House",
+    "authors": [
+      "Carmen Maria Machado"
+    ],
+    "isbn": "9781644450383",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9781644450383-L.jpg",
+    "categories": [
+      "Memoir",
+      "Nonfiction"
+    ],
+    "publisher": "Graywolf",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.285245+00:00"
+  },
+  {
+    "id": "9c30d2f6-d5d9-4d1b-ad91-741df3b0d739",
+    "title": "The Argonauts",
+    "authors": [
+      "Maggie Nelson"
+    ],
+    "isbn": "9781555977351",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9781555977351-L.jpg",
+    "categories": [
+      "Memoir",
+      "Nonfiction"
+    ],
+    "publisher": "Graywolf",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.285260+00:00"
+  },
+  {
+    "id": "aa2e8391-8eab-4239-ad77-f90ab9261d45",
+    "title": "Luster",
+    "authors": [
+      "Raven Leilani"
+    ],
+    "isbn": "9780374194321",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9780374194321-L.jpg",
+    "categories": [
+      "Fiction",
+      "Literary"
+    ],
+    "publisher": "FSG",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.285274+00:00"
+  },
+  {
+    "id": "3ae80cba-2a6c-4295-b998-e66cc522f0c2",
+    "title": "Assembly",
+    "authors": [
+      "Natasha Brown"
+    ],
+    "isbn": "9780316268608",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9780316268608-L.jpg",
+    "categories": [
+      "Fiction",
+      "Literary"
+    ],
+    "publisher": "Little Brown",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.285286+00:00"
+  },
+  {
+    "id": "9af400ec-d540-41e0-bb34-d90b55d20e36",
+    "title": "Burnt Sugar",
+    "authors": [
+      "Avni Doshi"
+    ],
+    "isbn": "9781468316506",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9781468316506-L.jpg",
+    "categories": [
+      "Fiction",
+      "Literary"
+    ],
+    "publisher": "Overlook",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.285298+00:00"
+  },
+  {
+    "id": "50fbd258-cd09-4753-a7fd-21dd90cafae4",
+    "title": "Bewilderment",
+    "authors": [
+      "Richard Powers"
+    ],
+    "isbn": "9780393881141",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9780393881141-L.jpg",
+    "categories": [
+      "Fiction",
+      "Literary"
+    ],
+    "publisher": "Norton",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.285311+00:00"
+  },
+  {
+    "id": "c251bc88-eed8-43df-a9b3-ed7b49b43ea1",
+    "title": "The Promise",
+    "authors": [
+      "Damon Galgut"
+    ],
+    "isbn": "9781609457006",
+    "cover_url": "https://covers.openlibrary.org/b/isbn/9781609457006-L.jpg",
+    "categories": [
+      "Fiction",
+      "Literary"
+    ],
+    "publisher": "Europa",
+    "designer": "",
+    "design_firm": "",
+    "source": "curated",
+    "collected_at": "2026-03-10T19:52:32.285323+00:00"
+  }
+]
